@@ -1,0 +1,6 @@
+{
+  "name": "PetChain - Historia Clínica Universal de Mascotas en Avalanche",
+  "description": "Registro de salud único, verificable y portable para mascotas en Avalanche Fuji testnet. Firmado por veterinarios, controlado por el dueño.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
